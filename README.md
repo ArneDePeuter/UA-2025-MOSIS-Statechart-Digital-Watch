@@ -45,3 +45,190 @@ We wrote following properties, and they all satisfy.
 
 ---
 
+> R2: When displaying the time, or displaying the chrono, pressing the top-left button toggles between time and chrono mode.
+
+
+[Statechart at this step](https://deemz.org/public/teaching/mosis25/statebuddy/#eJyVmN2K3DYUgF/F6KLsgjvRj/VjXxRKkobQJhuSDQSWLTi2ZtfEYw+2JrubMLnum/S9+iRFluyRLHsgl3N+Ph2dc3Qkz3cgy0q13QeVKwmy76BrD43Km7ta9iC7+Q4OVQkywDAGMVDt/i+5VdrsEWSYkhg8gYzzYwz66pu0cpRCbhQYHWPwpWo0IW9KcIxPPBHwOEkHNySwD2QIDook5Sde27k4ygMcSji0vGQDIRcIU59LUzEYUIjWuJgFXMLGMJGPIxgPCszxGo7BMExBU+tGlsNENDELYriaThqmE1EqLBitgU0BEeKrYBgmIMFog6lF880cmpANN1phlMtggsKIUWIaB4tkDjWpFWKdRxZ41PBoIoIgbYTrDZqGDZra8Pgch02F0mSGu42Bko/KO0lo2Lh8VCADz55FXduqMMVizCHBG3p0C00976JtVNfWtezCPkUmZwgSD8B8QN0WX8L1ke2MNHV9E3/xurq7V+dCEPbgYoRcDPMzsGtLGfUPlSruFxiI2rGAEZ/a2IWlJ5j1fNfJvpdliOI2qVjQDcQJgSQhDPPUSxDDfoLuu7ZphyBDIEOm8Dg9A0Q+UFXFl6q5C3PO7PhIuV9yRmb+O7kSTkoMgkC8Hk5CForYNiENI9PuxK8eFCf/fKtkF6E+ehb9XTXFdbULo6Ip2oy9jL1AEi+QqqxDZ0GtK/H3gL2iv9d7sFXXoQx7ulrYEsRsCcecSGSjuicNicqq39f50/OhARZqT8bQ2JlmomfIi+lCKbExsmSdy+FPdL2wXcHPdQUPM/pe1jJfRGJmb2QkvNmC5q2Bh9YwTXa13S5UBCJDEt6koWS1wAtjXlhG6kWTsIVG31ZNXke9LNqm7Bc2hu2TgJOjnt5517UP3viGOlG9yrupvxkfr0MCyTEGUs9/oxrbjUP/SGM6gyTWEhPmEaahwKHnPw8CJSZu5gcw1kl4tSZw5s3tSwnTxHMXtjhYeKsnaOafjvvHqeePELEjhHgjJBHz8DFDNlPcJ2CW2CvcJ6RzArKvHZr6BGEzo8lug+EAIOxKFM42MZ0fj8DYnMChvalSMjtoHk/Q8dI4c8BZUGFha0mCy8ujc3vtEzEPwqUHBaDjTUbPxk4ZOb0pffptDMoq3w3nKru5jcF91au2ezI/GvmoXr8AGeMoBr2sZaGqttE6/ZS6bx/+lE89yFR3kDH41rY7kKEYVE0vO/VGX3aZOcrG+I+qKd/LfZ0XEmTbvO5lDLZVU16b0w5i0BntSaDdho+c606enLT0dbM/qJdfZaOmAIxYya7J61BzdVCLHu/qvFGu4HnbNGajvl3X7mWnKulJXz7K4qBtr7thW0az18y3+U4noKzuKpXX0UOuintgdXqNXpdn+LU5VBs70t60h16+aB90ko3yNO5OutvYcxwG7ZrnTOm6fm6Vanfr3ov6ELAa95J6Fvqk/Lhf2/HH/fp+Ay9PdW6vvueC9sw+l3xn4fbFppO9VPYd4pi7YmPoP1kcU19hjMdXkmM2ijza8EwJWYPYJW23IWq7tSayKV+WlXItRpExqJoiDPskNEaf5V3VzDknoTHqpfq9zrudazPJpsU+ODPIXe8kH2n699thjri8SToR53kaRVP55w+Z7Ab0hdNso9x1cF92jr0rDvjTu22+wKSYXPIxUYNdPqbIKJ1WnoewoJq5LQUeapbWCsJf0i2stuLnqcY2kv6507/1RZQfVGuH9jSAnWF9A15FF/PvjV9/s8/b5hLE2iCw+CW6+BT9mEkvL7XnxasbGGMI4W10MVIuLSe6+OFXOvrvn3+jT9GCUH8T6ltyYH6y36xaEP086+RsaSM8utTpywtVfZX2CnsCGYxBn3+V5XBr2Ztfp/FDof8U8C7a4X50brfj/y2ZSmA=)
+
+
+![R1](./images/R2.png)
+
+### Explanation
+
+We added a mode controller region. This switches between 2 modes. Both mode states react to the same input event `topLeftPressed`. On etry of each state the output event of that regarding state is fired.
+
+### MTL Validation
+
+* Pressing top-left toggles from time → chrono
+    * `G ( (~topLeftPressed ∧ X topLeftPressed ∧ timeMode) -> X chronoMode )`
+* Pressing top-left toggles from chrono → time
+    * `G ( (~topLeftPressed ∧ X topLeftPressed ∧ chronoMode) -> X timeMode )`
+
+---
+
+> R3: When in chrono mode, pressing the bottom-right button toggles the chrono between 'paused' and 'running'.
+
+[Statechart at this step]()
+
+![R3](./images/R3.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R4: When in chrono mode, pressing the bottom-left button resets the chronometer to zero.
+
+[Statechart at this step]()
+
+![R4](./images/R4.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R5: When the chrono is running, the chronometer value is incremented by 1/100 second 100 times per second. The chronometer remains running until it is paused, even if we leave the chrono mode.
+
+[Statechart at this step]()
+
+![R5](./images/R5.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R6: The current time is incremented (ticks) by 1 second every second, even when we are not displaying the current time, except when we are editing the current time: then the time should not tick.
+
+[Statechart at this step]()
+
+![R6](./images/R6.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R7: Pressing the bottom-left button when the time is being displayed (not in edit mode) will show the alarm time and toggle the alarm (on/off). Releasing the bottom-left button will show the current time again.
+
+[Statechart at this step]()
+
+![R7](./images/R7.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R8: If however the bottom-left button is held pressed for 2 seconds, we go into alarm edit mode.
+
+[Statechart at this step]()
+
+![R8](./images/R8.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R9: Likewise, when displaying the current time (not in edit mode), and pressing and holding the bottom-right button for 2 seconds, we go into time edit mode.
+
+[Statechart at this step]()
+
+![R9](./images/R9.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R10: In edit mode, pressing the bottom-left button will immediately increment the current selected (blinking) numbers.
+
+[Statechart at this step]()
+
+![R10](./images/R10.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R11: In edit mode, holding the bottom-left button has the additional effect incrementing the current selected numbers every 100ms.
+
+[Statechart at this step]()
+
+![R11](./images/R11.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R12: In edit mode, pressing the bottom-right button will select the next numbers (hours -> minutes -> seconds -> hours).
+
+[Statechart at this step]()
+
+![R12](./images/R12.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R13: Not pressing the bottom left or bottom right buttons in edit mode for 5 seconds, will end the edit mode, and go back to displaying the current time.
+
+[Statechart at this step]()
+
+![R13](./images/R13.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R14: When the alarm goes off, the light should start blinking, meaning 500 ms on, then 500 ms off, repeatedly. The blinking ends on its own after 4-seconds.
+
+[Statechart at this step]()
+
+![R14](./images/R14.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R15: During the blinking, a 'beep' must occur every time the screen turns on/off (for a total of 8 beeps if we let the blinking run its entire 4 seconds).
+
+[Statechart at this step]()
+
+![R15](./images/R15.png)
+
+### Explanation
+
+### MTL Validation
+
+---
+
+> R16: If any button is pressed while the alarm is blinking, the blinking ends, and the alarm is turned off as well. (if the blinking ends on its own (after 4 seconds), the alarm remains on)
+
+[Statechart at this step]()
+
+![R16](./images/R16.png)
+
+### Explanation
+
+### MTL Validation
+
