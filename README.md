@@ -68,9 +68,11 @@ We added a mode controller region. This switches between 2 modes. Both mode stat
 
 > R3: When in chrono mode, pressing the bottom-right button toggles the chrono between 'paused' and 'running'.
 
+> R5: When the chrono is running, the chronometer value is incremented by 1/100 second 100 times per second. The chronometer remains running until it is paused, even if we leave the chrono mode.
+
 [Statechart at this step](https://deemz.org/public/teaching/mosis25/statebuddy/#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)
 
-![R3](./images/R3.png)
+![R3](./images/R3-5.png)
 
 ### Explanation
 
@@ -78,43 +80,47 @@ We created a separate region for controlling the chrono. First this controller s
 
 ### Validation
 
-We validated this requirement visually. 
+We validated this requirement visually. The chrono timer increments correctly.
 
 ---
 
 > R4: When in chrono mode, pressing the bottom-left button resets the chronometer to zero.
 
-[Statechart at this step]()
+[Statechart at this step](https://deemz.org/public/teaching/mosis25/statebuddy/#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)
 
 ![R4](./images/R4.png)
 
 ### Explanation
 
-### MTL Validation
+We expanded the chrono controller activate state. So now it has 2 concurrent regions. On every botton left press while in the active mode of the chrono controller, we output a resetChrono event.
 
----
+### Validation
 
-> R5: When the chrono is running, the chronometer value is incremented by 1/100 second 100 times per second. The chronometer remains running until it is paused, even if we leave the chrono mode.
-
-[Statechart at this step]()
-
-![R5](./images/R5.png)
-
-### Explanation
-
-### MTL Validation
+We validated this requirement visually. The chrono timer resets.
 
 ---
 
 > R6: The current time is incremented (ticks) by 1 second every second, even when we are not displaying the current time, except when we are editing the current time: then the time should not tick.
 
-[Statechart at this step]()
+> R9: Likewise, when displaying the current time (not in edit mode), and pressing and holding the bottom-right button for 2 seconds, we go into time edit mode.
 
-![R6](./images/R6.png)
+> R13: Not pressing the bottom left or bottom right buttons in edit mode for 5 seconds, will end the edit mode, and go back to displaying the current time.
+
+[Statechart at this step](https://deemz.org/public/teaching/mosis25/statebuddy/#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)
+
+![R9](./images/R6-9-13.png)
 
 ### Explanation
 
-### MTL Validation
+When the internal event beginEdit is received, we stop the ticking of the clock, when endEdit is received we continue the clock.
+
+When the bottom right button is pressed we go into entrying edit mode state. If we keep holding it for 2 seconds we enter the time edit mode. (if we release too early we go back to timemode). We also fire the internal events. After 5s if we havent pressed bottom right or bottom left we go back to timemode and also fire the internal events.
+
+Now understanding how we can use internal events, we updated how the chrono controller changes from idle to active.
+
+### Validation
+
+We validated this visually. Everything works accordingly.
 
 ---
 
@@ -135,18 +141,6 @@ We validated this requirement visually.
 [Statechart at this step]()
 
 ![R8](./images/R8.png)
-
-### Explanation
-
-### MTL Validation
-
----
-
-> R9: Likewise, when displaying the current time (not in edit mode), and pressing and holding the bottom-right button for 2 seconds, we go into time edit mode.
-
-[Statechart at this step]()
-
-![R9](./images/R9.png)
 
 ### Explanation
 
@@ -190,7 +184,6 @@ We validated this requirement visually.
 
 ---
 
-> R13: Not pressing the bottom left or bottom right buttons in edit mode for 5 seconds, will end the edit mode, and go back to displaying the current time.
 
 [Statechart at this step]()
 
