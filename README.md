@@ -48,10 +48,10 @@ We wrote following properties, and they all satisfy.
 > R2: When displaying the time, or displaying the chrono, pressing the top-left button toggles between time and chrono mode.
 
 
-[Statechart at this step](https://deemz.org/public/teaching/mosis25/statebuddy/#eJyVmN2K3DYUgF/F6KLsgjvRj/VjXxRKkobQJhuSDQSWLTi2ZtfEYw+2JrubMLnum/S9+iRFluyRLHsgl3N+Ph2dc3Qkz3cgy0q13QeVKwmy76BrD43Km7ta9iC7+Q4OVQkywDAGMVDt/i+5VdrsEWSYkhg8gYzzYwz66pu0cpRCbhQYHWPwpWo0IW9KcIxPPBHwOEkHNySwD2QIDook5Sde27k4ygMcSji0vGQDIRcIU59LUzEYUIjWuJgFXMLGMJGPIxgPCszxGo7BMExBU+tGlsNENDELYriaThqmE1EqLBitgU0BEeKrYBgmIMFog6lF880cmpANN1phlMtggsKIUWIaB4tkDjWpFWKdRxZ41PBoIoIgbYTrDZqGDZra8Pgch02F0mSGu42Bko/KO0lo2Lh8VCADz55FXduqMMVizCHBG3p0C00976JtVNfWtezCPkUmZwgSD8B8QN0WX8L1ke2MNHV9E3/xurq7V+dCEPbgYoRcDPMzsGtLGfUPlSruFxiI2rGAEZ/a2IWlJ5j1fNfJvpdliOI2qVjQDcQJgSQhDPPUSxDDfoLuu7ZphyBDIEOm8Dg9A0Q+UFXFl6q5C3PO7PhIuV9yRmb+O7kSTkoMgkC8Hk5CForYNiENI9PuxK8eFCf/fKtkF6E+ehb9XTXFdbULo6Ip2oy9jL1AEi+QqqxDZ0GtK/H3gL2iv9d7sFXXoQx7ulrYEsRsCcecSGSjuicNicqq39f50/OhARZqT8bQ2JlmomfIi+lCKbExsmSdy+FPdL2wXcHPdQUPM/pe1jJfRGJmb2QkvNmC5q2Bh9YwTXa13S5UBCJDEt6koWS1wAtjXlhG6kWTsIVG31ZNXke9LNqm7Bc2hu2TgJOjnt5517UP3viGOlG9yrupvxkfr0MCyTEGUs9/oxrbjUP/SGM6gyTWEhPmEaahwKHnPw8CJSZu5gcw1kl4tSZw5s3tSwnTxHMXtjhYeKsnaOafjvvHqeePELEjhHgjJBHz8DFDNlPcJ2CW2CvcJ6RzArKvHZr6BGEzo8lug+EAIOxKFM42MZ0fj8DYnMChvalSMjtoHk/Q8dI4c8BZUGFha0mCy8ujc3vtEzEPwqUHBaDjTUbPxk4ZOb0pffptDMoq3w3nKru5jcF91au2ezI/GvmoXr8AGeMoBr2sZaGqttE6/ZS6bx/+lE89yFR3kDH41rY7kKEYVE0vO/VGX3aZOcrG+I+qKd/LfZ0XEmTbvO5lDLZVU16b0w5i0BntSaDdho+c606enLT0dbM/qJdfZaOmAIxYya7J61BzdVCLHu/qvFGu4HnbNGajvl3X7mWnKulJXz7K4qBtr7thW0az18y3+U4noKzuKpXX0UOuintgdXqNXpdn+LU5VBs70t60h16+aB90ko3yNO5OutvYcxwG7ZrnTOm6fm6Vanfr3ov6ELAa95J6Fvqk/Lhf2/HH/fp+Ay9PdW6vvueC9sw+l3xn4fbFppO9VPYd4pi7YmPoP1kcU19hjMdXkmM2ijza8EwJWYPYJW23IWq7tSayKV+WlXItRpExqJoiDPskNEaf5V3VzDknoTHqpfq9zrudazPJpsU+ODPIXe8kH2n699thjri8SToR53kaRVP55w+Z7Ab0hdNso9x1cF92jr0rDvjTu22+wKSYXPIxUYNdPqbIKJ1WnoewoJq5LQUeapbWCsJf0i2stuLnqcY2kv6507/1RZQfVGuH9jSAnWF9A15FF/PvjV9/s8/b5hLE2iCw+CW6+BT9mEkvL7XnxasbGGMI4W10MVIuLSe6+OFXOvrvn3+jT9GCUH8T6ltyYH6y36xaEP086+RsaSM8utTpywtVfZX2CnsCGYxBn3+V5XBr2Ztfp/FDof8U8C7a4X50brfj/y2ZSmA=)
+[Statechart at this step](https://deemz.org/public/teaching/mosis25/statebuddy/#eJydmFmL3DgQgP+K0UOYAW9Hh3W4HxaWZBLCbg4yEwgMs+DY6hkRt93Y6jkyzP72RZZ8yLIbdh9dx6dSqVSl7mcgC6Xr5lJnWoLtM2jqY6Wz6raULdheP4OjKsAWMIxBDHR9+EvutDF7BFtMkxg8gS2HLzFo1S/p5CgVaAMZpp1WULphgtOXGPxUlWFlVQFe4pEsAjInaeeLBPbRDMFOkaR85NXNFEd5gEMJh46XbCDkAmHqc2kqOgMK0RoXs4BLWB8m8nEE406BOV7DMRiGKWjq3MhymMhlHGG4mk4aphNRKhwYrYGJBSO+CoZhAhKMNu6YMeebOTQhG+6KwCqXwQSFEaOEW6xI5lCbWiHWeWSBRy2PJiII0kW4XqBpWKCpC4/PcdieUJrMcDcx0PJRe3cKdRuXjxpswevXUVPXOkyx6HNI8Ia+TA+aet55XemmLkvZhHWKbM4QJB6A+YCyzn+G6yNXGWk69U38xUt1e6ffrEcg3L3FCE0pzE/Avi7k5YPS+d0CAlHXFDDiQxFPWenIcp5fGtm2sghR3KUUC7qBOCGQJIRhnnrpYcQLTqu9/FgXMqSx/ran5AQN+8m+a+qqXualA4+v8xCeRZf/VNVteHxsZHnpSkh4gJ8rOwWCiDCy5U7844NiZGQ7LZsItdHr6G9V5VdqH3JoijZ9LWMvOckIkpVungwlKlR7KLOnN12qFtJEXFA4WU9TknjbVEUZhiWoC4r4rtgrqK8mQ66iTHguY2FcELMlHKMn9riYLsSIbduE4fUdcvgf6l7YaiD8BDDh4b6/ylJmi0jM3ERGwustaF4auCsNV2i73ULeILIk4XUaSlaPYaHNC8dIvWgSFhb7O1Vl5aXM66poF7aF3YOAkxfTu7OmqR+85g1NmlqdNUN1M94PQwLJSwyk6f5W1ZcEh/4txHQGSZwlJswjDPeYQ89/HgRKbNzMD6A/JeGdNIEzb+7eSZgmnrtwR4OFt3qCZv5pv3+cev4I9XeVeA0kEfPwMUMuU9wnYJa4Ae4T0jkBubcOTX2CcJkx5Gl54QAg3EoUzjYx3B6PwNicwGG6MhA8nnCvOZyeaGAsOGHhzpIEw8ujczf0iTg1lYIDoMgFRU/GThkZX5Q+/SYGhcr23b3aXt/E4E61um6e7EclH/WHt2DLzIu7laXMtaorozMPqbv64U/51IKtbo4yBr/qeg+2cCNioKpWNrobmFt7la35O1UVX+WhzHIJtrusbGUMdqoqruxtBzForHYUGLcvZa0HeyPoJt9VI6Un/VAdjvriXlZ6iMmKtWyqrAw1n4960eNLmVV6KnhTV5Xdu2/X1AfZaCU96cWjzI/G9qrp9mk1B8P8lO1NRgp1q3RWRg+Zzu+A05k1WnNi3dfmqDauy32sj618Wz+YvFvl2AFH3U3sOXadd81zppy6/qi1rvfr3ov6ELAa95J6Fvqg/HZY2/G3w/p+Ay9PdWqvvueC9sQ+l3xn4bb5ppGt1O6JNDGfiq2h/5qamPoKa9w/biZmvcijde+WkNWJp6TdLkTtds5EVsVFofTUohdZA1XlYdij0Br9kLeqmnNGoTVqpf6jzJr91GaQDYtdTtrSdL1R3tPM96eusUx5g3QgzvPUi4bjn79sttegzSfF1sunDtOn3sR+Kg74w0NuvsCgGFyyPlGdXdanyConpTwPYUE1c1sKPNQsrRWEv6RbWG3Fz1P1ZST9e2e+zWzKjrp2TXtowJNmfQ3eR2fznwm//d7/sDoHsTEILF5FZ9+jf2bS83Pjefb+GsYYQngTnfWU845zFp25i6aqW1NHURRFrzrMJIHRq+h75Is67vdodLY3KAqpTvH/qF1I5yahWa7VvXRDzbzLY9Bm97Lo5ph7HpjEXubmjwNv9HYT05t396pVP0ppRreZauZB0jR10148HrKqMIfbub/8C+E2ZSQ=)
 
 
-![R1](./images/R2.png)
+![R2](./images/R2.png)
 
 ### Explanation
 
@@ -59,22 +59,26 @@ We added a mode controller region. This switches between 2 modes. Both mode stat
 
 ### MTL Validation
 
-* Pressing top-left toggles from time → chrono
-    * `G ( (~topLeftPressed ∧ X topLeftPressed ∧ timeMode) -> X chronoMode )`
-* Pressing top-left toggles from chrono → time
-    * `G ( (~topLeftPressed ∧ X topLeftPressed ∧ chronoMode) -> X timeMode )`
+* Whenever the watch is showing the time, and the top-left button becomes pressed, the watch must switch to displaying the chronometer in the next state.
+    * `G( (displayingTime    & ~topLeftPressed & X topLeftPressed) -> X displayingChrono )`
+* Whenever the watch is showing the chronometer, and the top-left button becomes pressed, the watch must switch to displaying the time in the next state.
+    * `G( (displayingChrono  & ~topLeftPressed & X topLeftPressed) -> X displayingTime )`
 
 ---
 
 > R3: When in chrono mode, pressing the bottom-right button toggles the chrono between 'paused' and 'running'.
 
-[Statechart at this step]()
+[Statechart at this step](https://deemz.org/public/teaching/mosis25/statebuddy/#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)
 
 ![R3](./images/R3.png)
 
 ### Explanation
 
-### MTL Validation
+We created a separate region for controlling the chrono. First this controller starts in idle mode, if left button is pressed and we came from the `timeMode` we now enter the active state of the chrono. We always start paused. When pressing the right button now, we start incrementing the chrono every 10 ms. This because the chrono advances time by 1/100 seconds. We can pause again by pressing the bottom right button again. We can go back to idle if top left is pressed again.
+
+### Validation
+
+We validated this requirement visually. 
 
 ---
 
@@ -232,3 +236,5 @@ We added a mode controller region. This switches between 2 modes. Both mode stat
 
 ### MTL Validation
 
+
+*Generative AI was used for grammar/spelling checking, and also for help with generating MTL queries*
