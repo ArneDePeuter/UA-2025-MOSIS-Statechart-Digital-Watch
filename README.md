@@ -123,111 +123,51 @@ Now understanding how we can use internal events, we updated how the chrono cont
 We validated this visually. Everything works accordingly.
 
 ---
-
 > R7: Pressing the bottom-left button when the time is being displayed (not in edit mode) will show the alarm time and toggle the alarm (on/off). Releasing the bottom-left button will show the current time again.
-
-[Statechart at this step]()
-
-![R7](./images/R7.png)
-
-### Explanation
-
-### MTL Validation
-
----
 
 > R8: If however the bottom-left button is held pressed for 2 seconds, we go into alarm edit mode.
 
-[Statechart at this step]()
-
-![R8](./images/R8.png)
-
-### Explanation
-
-### MTL Validation
-
----
-
 > R10: In edit mode, pressing the bottom-left button will immediately increment the current selected (blinking) numbers.
-
-[Statechart at this step]()
-
-![R10](./images/R10.png)
-
-### Explanation
-
-### MTL Validation
-
----
 
 > R11: In edit mode, holding the bottom-left button has the additional effect incrementing the current selected numbers every 100ms.
 
-[Statechart at this step]()
-
-![R11](./images/R11.png)
-
-### Explanation
-
-### MTL Validation
-
----
-
 > R12: In edit mode, pressing the bottom-right button will select the next numbers (hours -> minutes -> seconds -> hours).
-
-[Statechart at this step]()
-
-![R12](./images/R12.png)
-
-### Explanation
-
-### MTL Validation
-
----
-
-
-[Statechart at this step]()
-
-![R13](./images/R13.png)
-
-### Explanation
-
-### MTL Validation
-
----
 
 > R14: When the alarm goes off, the light should start blinking, meaning 500 ms on, then 500 ms off, repeatedly. The blinking ends on its own after 4-seconds.
 
-[Statechart at this step]()
-
-![R14](./images/R14.png)
-
-### Explanation
-
-### MTL Validation
-
----
-
 > R15: During the blinking, a 'beep' must occur every time the screen turns on/off (for a total of 8 beeps if we let the blinking run its entire 4 seconds).
-
-[Statechart at this step]()
-
-![R15](./images/R15.png)
-
-### Explanation
-
-### MTL Validation
-
----
 
 > R16: If any button is pressed while the alarm is blinking, the blinking ends, and the alarm is turned off as well. (if the blinking ends on its own (after 4 seconds), the alarm remains on)
 
-[Statechart at this step]()
+[Statechart at this step](https://deemz.org/public/teaching/mosis25/statebuddy/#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)
 
-![R16](./images/R16.png)
+![R9](./images/final.png)
 
 ### Explanation
-
+* R7
+  * When the bottom-left button is pressed in this scenario, we are transitioning from state `timeMode` to `Show & toggle alarm` in the region `modeSwitcher`. Releasing this button after holding it for less than 2 seconds transitions back to the `timeMode` state.
+  * Upon entry, `Show & toggle alarm` state fires `displayAlarm` event to the plant, but also toggles the boolean variable `alarmMode` and fires event `setAlarm(alarmMode)`
+* R8
+  * In region `modeSwitcher`, we transition from state `Show & toggle alarm` to `Alarm edit mode`. In the `Edit controller` region, we transition from `Idle` to `Edit mode` which fires a plant event `beginEdit`, which displays the edit screen.
+* R10
+  * `Alarm edit mode` in `modeSwitcher` region transitions to itself, while in `Edit controller` we get a transition from `Edit mode` to `Increment selection`
+  * The state `Increment selection` fires the plant event `incSelection` on entry
+* R11
+  * As long as we're holding the bottom left button, we remain in `Increment selection` state in the `Edit controller` region. Until the button is released, a self-transition is fired every 100 milliseconds for the state so that the entry event described above is fired.
+* R12
+  * This is the self-transition in state `Edit mode` with an attached plant event `selectNext`.
+* R14
+  * When the alarm goes off, `Idle` state transitions to `Alarm` in `Alarm controller` region cause by the `alarm` input event from the plant
+  * This `Alarm` state fires internal event `_enterAlarmBlinking` upon entry, which causes the `Alarm blinker controller` region to transition from `Idle` to `Alarm blink`.
+  * `Alarm blink` state fires plant event `beep` as well as `lightOn` upon entry. On exit it fires `lightOff`.
+  * Afterwards, every 500 milliseconds the `Alarm blinker controller` switches between `Alarm blink` and `Alarm no blink` state. `Alarm no blink` has entry events `beep` and `lightOff`.
+  * This happens until either the `after 4s` transition fires from `Alarm` to `Idle` in `Alarm controller`, or any button has been pressed before the 4 seconds which transitions to `Reset` state. The latter state sets alarmMode boolean to false and calls `setsAlarm(false)` and then calls internal event `_resetAlarm` to transition back to `Idle`. Because of this internal event, the whole reset happens in an instant before going to idle.
+* R15
+  * This has been already described in the previous item. Both states `Alarm blink` and `Alarm no blink` in `Alarm blinker controller` region fire plant event `beep` upon entry.
+* R16
+  * This has been described in R14 list item.
 ### MTL Validation
+We validated this visually. Everything works accordingly.
 
 
 *Generative AI was used for grammar/spelling checking, and also for help with generating MTL queries*
